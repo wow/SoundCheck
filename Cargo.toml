@@ -30,7 +30,7 @@ ts-rs = { version = "12", features = ["serde-compat"] }
 beat-this = "1"
 rubato = "5"
 ebur128 = "0.1"
-lofty = "0.25"
+lofty = "0.26"
 directories = "6"
 blake3 = "1"
 # FLAC frames only (no rayon: single-threaded, deterministic); metadata blocks are our own.
@@ -50,7 +50,7 @@ xattr = "1.7"
 rustix = { version = "1.1.6", features = ["fs", "process"] }
 exacl = "0.13"
 # Local date of the backup folders (time zone from the system); MIT OR Unlicense, used under MIT.
-jiff = { version = "0.2", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
 tauri = { version = "2", features = [] }
 tauri-build = { version = "2", features = [] }
 tauri-plugin-opener = "2"
@@ -60,7 +60,7 @@ cpal = "0.18"
 rtrb = "0.4"
 
 # test and bench only
-approx = "0.5"
+approx = "0.7"
 criterion = { version = "0.8", default-features = false }
 proptest = "1"
 hound = "3.5"
